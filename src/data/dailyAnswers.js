@@ -7389,6 +7389,42 @@ const dailyWord = {
         word: 'GASÚR',
         meaning: 'jdfksdjsl',
         number: 3485
+    },'2026-11-21': {
+        word: 'CIÚIN',
+        meaning: 'jdfksdjsl',
+        number: 3486
+    },'2026-11-22': {
+        word: 'BOSCA',
+        meaning: 'jdfksdjsl',
+        number: 3487
+    },'2026-11-23': {
+        word: 'THEAS',
+        meaning: 'jdfksdjsl',
+        number: 3488
+    },'2026-11-24': {
+        word: 'URLÁR',
+        meaning: 'jdfksdjsl',
+        number: 3489
+    },'2026-11-25': {
+        word: 'IOMAÍ',
+        meaning: 'jdfksdjsl',
+        number: 3490
+    },'2026-11-26': {
+        word: 'TEANN',
+        meaning: 'jdfksdjsl',
+        number: 3491
+    },'2026-11-27': {
+        word: 'CROCH',
+        meaning: 'jdfksdjsl',
+        number: 3492
+    },'2026-11-28': {
+        word: 'FÓRSA',
+        meaning: 'jdfksdjsl',
+        number: 3493
+    },'2026-11-29': {
+        word: 'MADRA',
+        meaning: 'jdfksdjsl',
+        number: 3494
     }
 }
 
