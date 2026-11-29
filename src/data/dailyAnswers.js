@@ -7425,6 +7425,10 @@ const dailyWord = {
         word: 'MADRA',
         meaning: 'jdfksdjsl',
         number: 3494
+    },'2026-11-30': {
+        word: 'LAOCH',
+        meaning: 'jdfksdjsl',
+        number: 3495
     }
 }
 
