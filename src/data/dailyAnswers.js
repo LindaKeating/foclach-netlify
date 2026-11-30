@@ -7429,6 +7429,42 @@ const dailyWord = {
         word: 'LAOCH',
         meaning: 'jdfksdjsl',
         number: 3495
+    },'2026-12-01': {
+        word: 'LEASÚ',
+        meaning: 'jdfksdjsl',
+        number: 3496
+    },'2026-12-02': {
+        word: 'CÓSTA',
+        meaning: 'jdfksdjsl',
+        number: 3497
+    },'2026-12-03': {
+        word: 'CRUTH',
+        meaning: 'jdfksdjsl',
+        number: 3498
+    },'2026-12-04': {
+        word: 'ÁTHAS',
+        meaning: 'jdfksdjsl',
+        number: 3499
+    },'2026-12-05': {
+        word: 'ANONN',
+        meaning: 'jdfksdjsl',
+        number: 3500
+    },'2026-12-06': {
+        word: 'TÉACS',
+        meaning: 'jdfksdjsl',
+        number: 3501
+    },'2026-12-07': {
+        word: 'FEIRM',
+        meaning: 'jdfksdjsl',
+        number: 3502
+    },'2026-12-08': {
+        word: 'HALLA',
+        meaning: 'jdfksdjsl',
+        number: 3503
+    },'2026-12-09': {
+        word: 'ARAON',
+        meaning: 'jdfksdjsl',
+        number: 3504
     }
 }
 
