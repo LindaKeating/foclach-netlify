@@ -7465,6 +7465,46 @@ const dailyWord = {
         word: 'ARAON',
         meaning: 'jdfksdjsl',
         number: 3504
+    },'2026-12-10': {
+        word: 'GLÉAS',
+        meaning: 'jdfksdjsl',
+        number: 3505
+    },'2026-12-11': {
+        word: 'MISTE',
+        meaning: 'jdfksdjsl',
+        number: 3506
+    },'2026-12-12': {
+        word: 'BRÉAG',
+        meaning: 'jdfksdjsl',
+        number: 3507
+    },'2026-12-13': {
+        word: 'GUNNA',
+        meaning: 'jdfksdjsl',
+        number: 3508
+    },'2026-12-14': {
+        word: 'CAORA',
+        meaning: 'jdfksdjsl',
+        number: 3509
+    },'2026-12-15': {
+        word: 'ANIAR',
+        meaning: 'jdfksdjsl',
+        number: 3510
+    },'2026-12-16': {
+        word: 'DEARC',
+        meaning: 'jdfksdjsl',
+        number: 3511
+    },'2026-12-17': {
+        word: 'MOILL',
+        meaning: 'jdfksdjsl',
+        number: 3512
+    },'2026-12-18': {
+        word: 'SNÁMH',
+        meaning: 'jdfksdjsl',
+        number: 3513
+    },'2026-12-19': {
+        word: 'CNÁMH',
+        meaning: 'jdfksdjsl',
+        number: 3514
     }
 }
 
